@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Database & storage
+backend/__pycache__/*
+backend/wildlife.db
+backend/storage/*
+!backend/storage/.gitkeep
+backend/.venv/*
+backend/.venv_local/*
+
+# YOLO model weights and dataset files
+*.pt
+*.weights
+*.cfg
+*.data
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+
+# Logs and coverage
+*.log
+coverage/
+htmlcov/
+.pytest_cache/
+*.coverage
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Build artifacts
+build/
+# End of .gitignore
